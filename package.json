@@ -56,10 +56,10 @@
     "proof": "ush up npx typedoc --watch + ush ws --open docs"
   },
   "dependencies": {
-    "@grafctory/core": "^0.14.0"
+    "@grafctory/core": "^0.15.0"
   },
   "devDependencies": {
-    "@grafctory/rack": "^0.8.0",
+    "@grafctory/rack": "^0.8.3",
     "@types/node": "^26.1.1",
     "typedoc": "^0.28.14",
     "typescript": "^6.0.3",

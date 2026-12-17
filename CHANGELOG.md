@@ -8,7 +8,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 > [!NOTE]
 > Published as `@grafctory/trio` from version 0.3.1; earlier versions were published as `@metreeca/trio`.
 
-## [0.5.0](https://github.com/grafctory/trio/compare/v0.4.0...HEAD)
+## [Unreleased](https://github.com/grafctory/trio/compare/v0.5.0...HEAD)
+
+## [0.5.0](https://github.com/grafctory/trio/compare/v0.4.0...v0.5.0) - 2026-12-17
 
 ### Changed
 

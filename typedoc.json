@@ -5,17 +5,13 @@
     "src/builder.ts",
     "src/codecs/ntriples/index.ts"
   ],
-  "externalSymbolLinkMappings": {
-    "@grafctory/core": {
-      "*": "https://grafctory.github.io/core/"
-    }
-  },
+  "hostedBaseUrl": "https://grafctory.github.io/trio/",
   "includeVersion": true,
   "excludeExternals": true,
+  "sortEntryPoints": false,
   "sort": [
     "source-order"
   ],
-  "sortEntryPoints": false,
   "categorizeByGroup": true,
   "groupOrder": [
     "Variables",
@@ -24,6 +20,11 @@
     "*"
   ],
   "useFirstParagraphOfCommentAsSummary": true,
+  "externalSymbolLinkMappings": {
+    "@grafctory/core": {
+      "*": "https://grafctory.github.io/core/"
+    }
+  },
   "favicon": "https://www.metreeca.com/200.svg",
   "sourceLinkExternal": true,
   "markdownLinkExternal": true,

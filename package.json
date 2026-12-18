@@ -60,10 +60,10 @@
   },
   "devDependencies": {
     "@grafctory/rack": "^0.8.3",
-    "@types/node": "^26.1.1",
-    "typedoc": "^0.28.14",
+    "@types/node": "^22.20.8",
+    "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
-    "vitest": "^4.0.13"
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
